@@ -1,0 +1,165 @@
+export default function RomanticLoveWebsite() { return ( <div className="min-h-screen bg-black text-white overflow-x-hidden font-sans"> {/* HERO SECTION */} <section className="relative h-screen flex flex-col items-center justify-center text-center px-6 bg-gradient-to-b from-black via-rose-950 to-black overflow-hidden"> <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_#ff4d6d,_transparent_60%)]"></div>
+
+<div className="animate-pulse absolute top-10 left-10 text-4xl">❤️</div>
+    <div className="animate-bounce absolute bottom-20 right-10 text-3xl">✨</div>
+
+    <h1 className="text-5xl md:text-7xl font-bold leading-tight drop-shadow-2xl">
+      In a world full of people...
+      <br />
+      <span className="text-rose-400">my heart chose only you.</span>
+    </h1>
+
+    <p className="mt-6 text-lg md:text-2xl text-gray-300 max-w-2xl">
+      Every heartbeat, every smile, every dream of mine somehow leads back to you.
+    </p>
+
+    <button className="mt-10 px-8 py-4 rounded-full bg-rose-500 hover:bg-rose-400 transition-all duration-300 text-lg shadow-2xl shadow-rose-500/40">
+      Enter My Heart ❤️
+    </button>
+  </section>
+
+  {/* HER SECTION */}
+  <section className="py-24 px-6 bg-gradient-to-b from-black to-rose-950 text-center">
+    <div className="max-w-4xl mx-auto">
+      <div className="w-64 h-64 mx-auto rounded-full overflow-hidden border-4 border-rose-400 shadow-2xl shadow-rose-500/40">
+        <img
+          src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1000&auto=format&fit=crop"
+          alt="Her"
+          className="w-full h-full object-cover"
+        />
+      </div>
+
+      <h2 className="text-4xl md:text-5xl font-bold mt-10 text-rose-300">
+        She Is My Peace 🌸
+      </h2>
+
+      <p className="mt-8 text-lg md:text-xl text-gray-300 leading-9">
+        She may not know this...
+        <br />
+        but every single day, she becomes the reason I smile more,
+        dream bigger, and love deeper.
+        <br /><br />
+        To the world she is just one person,
+        but to me...
+        she is my entire world. ❤️
+      </p>
+    </div>
+  </section>
+
+  {/* LOVE SECTION */}
+  <section className="py-24 px-6 bg-black text-center">
+    <h2 className="text-5xl font-bold text-rose-400 mb-16">
+      How Much I Love You ♾️
+    </h2>
+
+    <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      {[
+        "You make ordinary moments feel magical ✨",
+        "Your smile heals my worst days ❤️",
+        "Loving you feels like home 🏡",
+        "You are the calm in my chaos 🌙",
+        "Every future dream of mine has you in it 💍",
+        "Even forever feels too short with you ♾️",
+      ].map((text, index) => (
+        <div
+          key={index}
+          className="bg-gradient-to-b from-rose-900/40 to-black border border-rose-500/20 rounded-3xl p-8 shadow-xl hover:scale-105 transition-all duration-300"
+        >
+          <p className="text-lg leading-8 text-gray-200">{text}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* TIMELINE */}
+  <section className="py-24 px-6 bg-gradient-to-b from-rose-950 to-black">
+    <h2 className="text-5xl font-bold text-center text-white mb-20">
+      Our Beautiful Story 📖
+    </h2>
+
+    <div className="max-w-3xl mx-auto space-y-10 border-l-2 border-rose-500 pl-8">
+      {[
+        ["First Meet 🌸", "The moment my life quietly changed forever."],
+        ["First Conversation 💬", "Hours felt like minutes when talking to you."],
+        ["First Laugh 😂", "That laugh became my favorite sound."],
+        ["First 'I Love You' ❤️", "A moment my heart will never forget."],
+      ].map(([title, desc], index) => (
+        <div key={index} className="relative">
+          <div className="absolute -left-[42px] top-2 w-5 h-5 bg-rose-500 rounded-full shadow-lg shadow-rose-500"></div>
+          <h3 className="text-2xl font-semibold text-rose-300">{title}</h3>
+          <p className="mt-2 text-gray-300 text-lg">{desc}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* LOVE LETTER */}
+  <section className="py-24 px-6 bg-black text-center">
+    <div className="max-w-4xl mx-auto bg-white/5 backdrop-blur-lg border border-white/10 rounded-[2rem] p-10 shadow-2xl">
+      <h2 className="text-5xl font-bold text-rose-400 mb-10">
+        A Letter From My Heart 💌
+      </h2>
+
+      <p className="text-lg md:text-2xl leading-10 text-gray-200">
+        Before you came into my life,
+        everything felt normal.
+        <br /><br />
+        But after you...
+        every little moment became special.
+        <br /><br />
+        Your presence feels like peace.
+        Your voice feels like comfort.
+        Your love feels like home.
+        <br /><br />
+        No matter what happens in life,
+        one thing will never change:
+        <br /><br />
+        <span className="text-rose-400 text-3xl font-bold">
+          I will always love you.
+        </span>
+      </p>
+    </div>
+  </section>
+
+  {/* FUTURE */}
+  <section className="py-24 px-6 bg-gradient-to-b from-black to-rose-950 text-center">
+    <h2 className="text-5xl font-bold text-rose-300 mb-16">
+      My Future Has You In It 💍
+    </h2>
+
+    <div className="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+      {[
+        "Late night drives 🌙",
+        "Traveling together ✈️",
+        "Building our dream home 🏡",
+        "Growing old together ❤️",
+      ].map((item, index) => (
+        <div
+          key={index}
+          className="rounded-3xl bg-white/5 p-8 border border-white/10 hover:bg-rose-500/10 transition-all duration-300"
+        >
+          <p className="text-xl text-white">{item}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* FINAL */}
+  <section className="h-screen flex flex-col items-center justify-center text-center px-6 bg-black relative overflow-hidden">
+    <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_#ff4d6d33,_transparent_70%)]"></div>
+
+    <h2 className="text-5xl md:text-7xl font-bold leading-tight text-white">
+      If I Had Another Life...
+    </h2>
+
+    <p className="mt-8 text-2xl md:text-3xl text-rose-300 max-w-3xl leading-relaxed">
+      I would still search for you,
+      choose you,
+      and love you all over again. ❤️
+    </p>
+
+    <div className="mt-16 text-6xl animate-pulse">💖</div>
+  </section>
+</div>
+
+); }
